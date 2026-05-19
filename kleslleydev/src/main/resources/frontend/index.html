@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KleslleyDev | Elite Programming Library</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <nav class="navbar">
+        <div class="logo">KLESLLEY<span>DEV</span></div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#pdfs">Biblioteca</a>
+            <a href="mailto:contato@kleslley.dev" class="btn-contact">Contato</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch-title">KleslleyDev</h1>
+            <p class="hero-subtitle">TRANSFORMANDO INICIANTES EM FUTUROS DESENVOLVEDORES.</p>
+            <div class="hero-btns">
+                <a href="#pdfs" class="btn-primary">Acessar Biblioteca</a>
+                <a href="#sobre" class="btn-secondary">Minha História</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1000" alt="Tech Background">
+                </div>
+                <div class="about-text">
+                    <span class="tag">MINHA JORNADA</span>
+                    <h2>Do Zero ao Código.</h2>
+                    <p>Eu comecei exatamente onde você está agora: perdido entre centenas de abas, sem saber por onde começar. Enfrentei a frustração de conteúdos rasos e a dificuldade de entender a lógica real por trás das ferramentas.</p>
+                    <p>O <strong>KleslleyDev</strong> nasceu para encurtar o seu caminho. O objetivo aqui não é apenas entregar código, mas sim a clareza que eu gostaria de ter tido. Criar estes materiais gratuitos é a minha forma de democratizar o ensino de tecnologia de alta performance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pdfs" class="pdf-section">
+        <div class="container">
+            <div class="mega-header">
+                <span class="subtitle">KNOWLEDGE BASE</span>
+                <h2 class="giant-text">A BASE DO SEU <br><span>FUTURO TECH</span></h2>
+                <p class="mega-description">
+                    Nesta biblioteca, cada PDF é mais do que um guia; é uma ferramenta de guerra para o mercado de trabalho. 
+                    Nós entregamos a mentalidade de um Engenheiro de Software. Domine a robustez do <strong>Java</strong>, 
+                    a agilidade do <strong>Spring Boot</strong> e a persistência com <strong>PostgreSQL</strong>.
+                </p>
+            </div>
+
+            <div class="pdf-grid" id="pdfContainer">
+                <div class="loader">Processando Biblioteca...</div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">KLESLLEY<span>DEV</span></div>
+            <div class="socials">
+                <a href="#"><i data-lucide="github"></i></a>
+                <a href="#"><i data-lucide="linkedin"></i></a>
+                <a href="#"><i data-lucide="instagram"></i></a>
+            </div>
+            <p class="copyright">&copy; 2024 KleslleyDev. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
